@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Phone Integrity</string>
+    <string name="notification_listener_label">Phone Integrity Notifications</string>
+    <string name="scanning_integrity">Scanning Integrity</string>
+</resources>

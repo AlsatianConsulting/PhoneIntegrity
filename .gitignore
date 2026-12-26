@@ -1,0 +1,24 @@
+# macOS
+.DS_Store
+
+# Gradle / Kotlin build state
+.gradle/
+.kotlin/
+build/
+**/build/
+
+# Android / IDE local state
+local.properties
+*.iml
+.idea/
+
+# Generated packages and temporary verification artifacts
+tmp_exports/
+tmp_exports_encrypted/
+tmp_phoneintegrity_screen.png
+*.apk
+*.aab
+*.zip
+
+# Logs
+*.log
